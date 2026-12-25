@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ग्रामपंचायत गोरमाळे | LGD कोड: 191032 | ता. बार्शी, जि. सोलापूर</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Noto Sans Devanagari', sans-serif;
+        }
+        body {
+            background-color: #f4f6f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        /* Top Bar */
+        .top-bar {
+            background-color: #0b3c5d;
+            color: #fff;
+            padding: 6px 20px;
+            font-size: 13px;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #ff7b00, #ffffff, #138808);
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            flex-wrap: wrap;
+        }
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo-circle {
+            width: 65px;
+            height: 65px;
+            background-color: #0b3c5d;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 20px;
+            border: 3px solid #fff;
+        }
+        .header-text h1 {
+            color: #0b3c5d;
+            font-size: 26px;
+            font-weight: 700;
+        }
+        .header-text p {
+            color: #222;
+            font-size: 15px;
+            font-weight: 600;
+        }
+        /* Navigation */
+        nav {
+            background-color: #0b3c5d;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav ul li a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 18px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            background-color: #ff7b00;
+        }
+        /* Notice Marquee */
+        .notice-bar {
+            background-color: #ffe8cc;
+            border-bottom: 2px solid #ff7b00;
+            padding: 8px 15px;
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            color: #b34700;
+        }
+        .notice-label {
+            background-color: #d9534f;
+            color: white;
+            padding: 3px 10px;
+            border-radius: 3px;
+            margin-right: 12px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(rgba(11, 60, 93, 0.78), rgba(11, 60, 93, 0.78)),
+                        url('https://images.unsplash.com/photo-1595974482597-4b8da8879bc5?auto=format&fit=crop&w=1200&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .hero h2 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 18px;
+            max-width: 750px;
+            margin: 0 auto 20px;
+        }
+        .hero-btn {
+            background-color: #ff7b00;
+            color: white;
+            padding: 10px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        /* Container */
+        .container {
+            max-width: 1150px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        .section-title {
+            text-align: center;
+            color: #0b3c5d;
+            font-size: 24px;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #ff7b00;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .center-heading {
+            text-align: center;
+        }
+        /* Grid Cards */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            border-top: 4px solid #0b3c5d;
+        }
+        .card h3 {
+            color: #0b3c5d;
+            margin-bottom: 10px;
+            font-size: 19px;
+        }
+        .card a {
+            color: #ff7b00;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            margin-top: 8px;
+        }
+        /* Officials */
+        .official-card {
+            text-align: center;
+            border-top: 4px solid #138808;
+        }
+        .official-card .phone-link {
+            color: #0b3c5d;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 16px;
+        }
+        .avatar {
+            width: 85px;
+            height: 85px;
+            background-color: #e9ecef;
+            border-radius: 50%;
+            margin: 0 auto 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: #0b3c5d;
+            border: 2px solid #138808;
+        }
+        /* Stats Bar */
+        .stats-bar {
+            background-color: #0b3c5d;
+            color: white;
+            padding: 25px 15px;
+            border-radius: 8px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            text-align: center;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        .stat-box h3 {
+            font-size: 26px;
+            color: #ffcc00;
+        }
+        /* Contact Form */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 6px;
+            margin-bottom: 14px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button[type="submit"] {
+            background-color: #138808;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button[type="submit"]:hover {
+            background-color: #0e6606;
+        }
+        /* Footer */
+        footer {
+            background-color: #0b3c5d;
+            color: white;
+            text-align: center;
+            padding: 20px 15px;
+            margin-top: 40px;
+            border-top: 4px solid #ff7b00;
+        }
+        footer p {
+            font-size: 14px;
+            margin: 5px 0;
+        }
+        footer a {
+            color: #ffcc00;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <span>महाराष्ट्र शासन | ग्रामविकास विभाग</span>
+        <span>LGD कोड: 191032 | वेळ: सकाळी १०:०० ते सायं. ५:३०</span>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-section">
+            <div class="logo-circle">ग्रा.पं.</div>
+            <div class="header-text">
+                <h1>ग्रामपंचायत गोरमाळे</h1>
+                <p>ता. बार्शी, जि. सोलापूर - ४१३४०१ (महाराष्ट्र)</p>
+            </div>
+        </div>
+        <div>
+            <strong>ई-मेल:</strong> gpgormale@gmail.com
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="#home">मुख्यपृष्ठ</a></li>
+            <li><a href="#services">नागरिक सेवा</a></li>
+            <li><a href="#officials">पदाधिकारी व कर्मचारी</a></li>
+            <li><a href="#stats">गावाची माहिती</a></li>
+            <li><a href="#contact">संपर्क व तक्रार</a></li>
+        </ul>
+    </nav>
+
+    <!-- Notice Bar -->
+    <div class="notice-bar">
+        <span class="notice-label">महत्त्वाची सूचना</span>
+        <marquee behavior="scroll" direction="left">
+            सर्व ग्रामस्थांना कळविण्यात येते की, घरपट्टी व पाणीपट्टी वेळेत भरून सहकार्य करावे. पुढील ग्रामसभा लवकरच जाहीर केली जाईल. डिजिटल इंडिया अंतर्गत आपली ग्रामपंचायत आता ऑनलाइन!
+        </marquee>
+    </div>
+
+    <!-- Hero Banner -->
+    <section class="hero" id="home">
+        <h2>ग्रामपंचायत गोरमाळेमध्ये आपले सहर्ष स्वागत आहे!</h2>
+        <p>पारदर्शक कारभार, डिजिटल सेवा आणि सर्वांगीण ग्रामविकासासाठी कटिबद्ध.</p>
+        <a href="#services" class="hero-btn">ऑनलाइन सेवा पहा</a>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Citizen Services -->
+        <div class="center-heading" id="services">
+            <h2 class="section-title">नागरिक सेवा व दाखले</h2>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <h3>📄 जन्म व मृत्यू दाखला</h3>
+                <p>जन्म व मृत्यू नोंदणी आणि अधिकृत प्रमाणपत्रासाठी आपले सरकार पोर्टलद्वारे अर्ज करा.</p>
+                <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank">अर्ज करा →</a>
+            </div>
+            <div class="card">
+                <h3>🏠 घरपट्टी व पाणीपट्टी</h3>
+                <p>मालमत्ता कर (नमुना ८) आणि पाणीपट्टीची माहिती व ऑनलाइन भरणा सुविधा.</p>
+                <a href="#contact">अधिक माहिती →</a>
+            </div>
+            <div class="card">
+                <h3>💍 विवाह नोंदणी व रहिवासी दाखला</h3>
+                <p>विवाह नोंदणी प्रमाणपत्र, रहिवासी दाखला आणि इतर आवश्यक ग्रामपंचायत कागदपत्रे.</p>
+                <a href="https://aaplesarkar.mahaonline.gov.in/" target="_blank">अर्ज करा →</a>
+            </div>
+        </div>
+
+        <!-- Officials -->
+        <div class="center-heading" id="officials">
+            <h2 class="section-title">पदाधिकारी व कर्मचारी</h2>
+        </div>
+        <div class="grid-3">
+            <div class="card official-card">
+                <div class="avatar">👤</div>
+                <h3>सरपंच</h3>
+                <p>श्री./सौ. [राजेंद्र दत्तात्रय पाटील ]</p>
+                <a href="tel:0000000000" class="phone-link">📞 संपर्क: [8329287870]</a>
+            </div>
+            <div class="card official-card">
+                <div class="avatar">👤</div>
+                <h3>उपसरपंच</h3>
+                <p>श्री./सौ. [उमेश लिंबराज खळदकर ]</p>
+                <a href="tel:0000000000" class="phone-link">📞 संपर्क: [8459653050]</a>
+            </div>
+            <div class="card official-card">
+                <div class="avatar">👨‍💼</div>
+                <h3>ग्रामसेवक / ग्रामविकास अधिकारी</h3>
+                <p>श्री. [व्ही  आर पवार ]</p>
+                <a href="tel:0000000000" class="phone-link">📞 संपर्क: [9011541134]</a>
+            </div>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="center-heading" id="stats">
+            <h2 class="section-title">गावाची थोडक्यात माहिती</h2>
+        </div>
+        <div class="stats-bar">
+            <div class="stat-box">
+                <h3>191032</h3>
+                <p>LGD कोड</p>
+            </div>
+            <div class="stat-box">
+                <h3>बार्शी</h3>
+                <p>तालुका</p>
+            </div>
+            <div class="stat-box">
+                <h3>सोलापूर</h3>
+                <p>जिल्हा</p>
+            </div>
+            <div class="stat-box">
+                <h3>[संख्या]</h3>
+                <p>एकूण कुटुंबे</p>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="center-heading" id="contact">
+            <h2 class="section-title">संपर्क व तक्रार निवारण</h2>
+        </div>
+        <div class="contact-grid">
+            <div>
+                <h3>ग्रामपंचायत कार्यालय पत्ता</h3>
+                <p><strong>कार्यालय:</strong> ग्रामपंचायत गोरमाळे, ता. बार्शी, जि. सोलापूर, महाराष्ट्र.</p>
+                <p><strong>वेळ:</strong> सोमवार ते शनिवार, सकाळी १०:०० ते सायं. ५:३० (रविवार व शासकीय सुट्टी वगळून)</p>
+                <p><strong>ई-मेल:</strong> gpgormale@gmail.com</p>
+                <p><strong>आपत्कालीन संपर्क:</strong> पोलीस: 112 | रुग्णवाहिका: 108</p>
+            </div>
+            <div>
+                <h3>सूचना / तक्रार नोंदवा</h3>
+                <form onsubmit="submitForm(event)">
+                    <label>पूर्ण नाव:</label>
+                    <input type="text" id="name" placeholder="तुमचे पूर्ण नाव लिहा" required>
+                    
+                    <label>मोबाईल नंबर:</label>
+                    <input type="tel" id="phone" placeholder="तुमचा मोबाईल नंबर लिहा" required>
+                    
+                    <label>तुमचा संदेश / तक्रार:</label>
+                    <textarea id="message" rows="3" placeholder="तक्रार किंवा सूचना सविस्तर लिहा..." required></textarea>
+                    
+                    <button type="submit">संदेश पाठवा</button>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© २०२६ ग्रामपंचायत गोरमाळे, ता. बार्शी, जि. सोलापूर. सर्व हक्क राखीव.</p>
+        <p>LGD कोड: 191032 | <a href="#home">वर जा ↑</a></p>
+    </footer>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('name').value;
+            alert('धन्यवाद ' + name + '! तुमची सूचना/तक्रार नोंदवली गेली आहे. ग्रामपंचायत कार्यालय लवकरच संपर्क साधेल.');
+            event.target.reset();
+        }
+    </script>
+
+</body>
+</html>
